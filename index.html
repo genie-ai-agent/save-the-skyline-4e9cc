@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Save the Skyline · Buy Out 262 Fifth Avenue</title>
+<meta name="description" content="A civic pledge to buy out and tear down 262 Fifth Avenue, restore the Empire State Building's iconic view, and protect the air rights forever." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700;9..144,900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="masthead">
+  <div class="rule"></div>
+  <div class="mast-row">
+    <div class="mast-left">EST. 2025 · NEW YORK CITY</div>
+    <div class="mast-title">SAVE&nbsp;THE&nbsp;SKYLINE</div>
+    <div class="mast-right">VOL. I &nbsp;·&nbsp; NO. 1</div>
+  </div>
+  <div class="rule"></div>
+  <div class="mast-sub">A Civic Pledge to Restore the Empire State Building&rsquo;s Iconic View</div>
+  <div class="rule thin"></div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">An Open Call to New Yorkers, Patrons, and the World</p>
+      <h1>Buy out <span class="em">262 Fifth Avenue</span>. Tear it down. Protect the view <em>in perpetuity.</em></h1>
+      <p class="lede">For nearly a century, the Empire State Building has stood as the spiritual center of the New York skyline. A new supertall at 262 Fifth Avenue threatens to obscure that silhouette from the south. We propose to buy the parcel, demolish the structure, and place its air rights into a permanent civic trust.</p>
+      <div class="hero-cta">
+        <a href="#pledge" class="btn primary">Make a Pledge</a>
+        <a href="#plan" class="btn ghost">Read the Plan</a>
+      </div>
+      <p class="footnote">Pledges are non-binding declarations of intent. No funds are collected on this page.</p>
+    </div>
+    <figure class="hero-figure">
+      <div class="skyline" aria-hidden="true">
+        <svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYEnd meet">
+          <defs>
+            <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#f5efe2"/>
+              <stop offset="1" stop-color="#e8dcc2"/>
+            </linearGradient>
+          </defs>
+          <rect width="600" height="420" fill="url(#sky)"/>
+          <g fill="#1a1a1a">
+            <rect x="20" y="320" width="40" height="100"/>
+            <rect x="70" y="290" width="55" height="130"/>
+            <rect x="135" y="310" width="38" height="110"/>
+            <rect x="180" y="260" width="60" height="160"/>
+            <polygon points="285,420 285,160 305,120 320,90 330,70 340,90 355,120 375,160 375,420"/>
+            <rect x="315" y="40" width="10" height="40"/>
+            <rect x="318" y="10" width="4" height="32"/>
+            <rect x="385" y="280" width="50" height="140"/>
+            <rect x="445" y="300" width="42" height="120"/>
+            <rect x="495" y="270" width="55" height="150"/>
+            <rect x="560" y="320" width="30" height="100"/>
+          </g>
+          <g class="intruder">
+            <rect x="230" y="95" width="38" height="325" fill="#b53a2b"/>
+            <rect x="232" y="110" width="34" height="310" fill="#9a2f23"/>
+          </g>
+          <g fill="#fff5e0" opacity="0.6">
+            <circle cx="322" cy="55" r="3"/>
+            <circle cx="322" cy="75" r="2"/>
+          </g>
+        </svg>
+        <figcaption>Fig. 1 &mdash; The 262 Fifth Avenue obstruction, shown in red.</figcaption>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="counter" id="pledge">
+  <div class="rule"></div>
+  <div class="counter-inner">
+    <p class="section-eyebrow">The Pledge</p>
+    <h2 class="section-title">Toward an Eight Hundred Million Dollar Civic Buyout</h2>
+
+    <div class="meter-wrap">
+      <div class="meter-numbers">
+        <div class="big-num" id="raised">$0</div>
+        <div class="goal">pledged of <strong>$800,000,000</strong> goal</div>
+      </div>
+      <div class="meter-track" aria-hidden="true">
+        <div class="meter-fill" id="meterFill"></div>
+        <div class="meter-ticks">
+          <span style="left:25%"></span>
+          <span style="left:50%"></span>
+          <span style="left:75%"></span>
+        </div>
+      </div>
+      <div class="meter-stats">
+        <div><span id="pct">0.00%</span> of goal</div>
+        <div><span id="backers">0</span> pledgers</div>
+        <div><span id="remain">$800,000,000</span> remaining</div>
+      </div>
+    </div>
+
+    <form id="pledgeForm" class="pledge-form" autocomplete="off">
+      <div class="row">
+        <label>Name <input type="text" name="name" required maxlength="60" placeholder="Jane Doe" /></label>
+        <label>Borough / City <input type="text" name="city" maxlength="40" placeholder="Manhattan" /></label>
+      </div>
+      <fieldset class="tiers" id="tiers"></fieldset>
+      <label class="custom">Or enter a custom amount
+        <div class="dollar-input"><span>$</span><input type="number" name="custom" min="1" step="1" placeholder="5000" /></div>
+      </label>
+      <button type="submit" class="btn primary big">Sign the Pledge</button>
+      <p class="footnote">Your name will appear on the public ledger below. No payment is processed.</p>
+    </form>
+  </div>
+  <div class="rule"></div>
+</section>
+
+<section class="plan" id="plan">
+  <p class="section-eyebrow">The Plan</p>
+  <h2 class="section-title">Four Acts to Restore the View</h2>
+  <ol class="acts" id="acts"></ol>
+</section>
+
+<section class="facts">
+  <p class="section-eyebrow">The Record</p>
+  <h2 class="section-title">What Stands at 262 Fifth, and What Was There Before</h2>
+  <div class="facts-grid" id="facts"></div>
+</section>
+
+<section class="ledger">
+  <div class="rule"></div>
+  <p class="section-eyebrow">The Public Ledger</p>
+  <h2 class="section-title">Pledgers of Record</h2>
+  <div id="ledger" class="ledger-list"></div>
+  <div class="rule"></div>
+</section>
+
+<section class="manifesto">
+  <p class="section-eyebrow">A Note from the Conveners</p>
+  <p class="manifesto-body">A skyline is a civic inheritance. It belongs to no one developer and to every citizen who looks up. The Empire State Building has carried this city through depression, war, blackout, and storm. Its silhouette, viewed from the south along Fifth, is among the most photographed compositions in the world. We will not let it be quietly fenced off by a single tower of luxury condominiums. Sign your name. Hold the line.</p>
+  <p class="signoff">&mdash; The Skyline Trust, in formation</p>
+</section>
+
+</main>
+
+<footer>
+  <div class="rule"></div>
+  <div class="foot-row">
+    <div>SAVE THE SKYLINE &copy; 2025</div>
+    <div>A civic pledge. Not a registered fundraiser.</div>
+    <div><a href="#pledge">Sign &rarr;</a></div>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
